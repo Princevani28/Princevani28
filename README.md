@@ -103,7 +103,7 @@ Built a **KNN-based personalized diet recommendation engine** with feature scali
 
 | Degree | Institution | Score | Year |
 |--------|------------|-------|------|
-| 🎓 **MCA (Master of Computer Applications)** | IPS Academy, Indore | CGPA: 7.1 | 2021 – 2026 |
+| 🎓 **MCA (Master of Computer Applications)** | IPS Academy, Indore | CGPA: 7.5 | 2021 – 2026 |
 | 📘 **Higher Secondary (Class XII)** | Datahari Public School, Kukshi | 79% | 2020 – 2021 |
 
 ---
